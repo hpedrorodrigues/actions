@@ -8,7 +8,7 @@ Action to set up a specific version of [Apache Maven].
 - uses: hpedrorodrigues/actions/setup-maven@v1.0.8
   with:
     # The version of Apache Maven to set up.
-    # (default: 3.9.16)
+    # (default: 3.10.3)
     version: ''
 
     # Base URL of a Maven-repository-layout mirror to download the Maven

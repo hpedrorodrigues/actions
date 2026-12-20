@@ -6,9 +6,9 @@ branding:
   color: gray-dark
 inputs:
   version:
-    description: The version of Apache Maven to set up (e.g., 3.9.16).
+    description: The version of Apache Maven to set up (e.g., 3.10.3).
     required: false
-    default: 3.9.16
+    default: 3.10.3
   mirror-url:
     description: >-
       Base URL of a Maven-repository-layout mirror to download the Maven
